@@ -26,13 +26,15 @@ def load_apps():
 
 def readme_table(apps):
     lines = [
-        "| Tool | What it does | Install | Try it |",
-        "| --- | --- | --- | --- |",
+        "| | Tool | What it does | Install | Try it |",
+        "| --- | --- | --- | --- | --- |",
     ]
     for app in apps:
+        logo = '<img src="%s" width="48" alt="%s logo">' % (
+            app["logo"], app["name"])
         tool = "[%s](%s)" % (app["name"], app["repo"])
-        lines.append("| %s | %s | `%s` | `%s` |" % (
-            tool, app["tagline"], app["install"], app["example"]))
+        lines.append("| %s | %s | %s | `%s` | `%s` |" % (
+            logo, tool, app["tagline"], app["install"], app["example"]))
     needs_ffmpeg = sorted(a["name"] for a in apps if a["requires"] == "ffmpeg")
     if needs_ffmpeg:
         lines.append("")
@@ -49,6 +51,7 @@ def card(app):
     example = html.escape(app["example"])
     return """      <article class="card" data-search="%s %s">
         <div class="card-top">
+          <img class="logo" src="%s" alt="%s logo" width="64" height="64">
           <div>
             <h3>%s</h3>
             <p class="tagline">%s</p>
@@ -60,7 +63,7 @@ def card(app):
       </article>""" % (
         html.escape((app["name"] + " " + app["tagline"]).lower()),
         html.escape(app["tagline"].lower()),
-        name, tagline,
+        app["logo"], name, name, tagline,
         install, install, example,
         app["color"], app["repo"])
 
@@ -73,7 +76,6 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
 <title>Forge — file tools for AI agents</title>
 <meta name="description" content="Forge is a family of file tools for AI agents: image, video, audio, docs, PDF, slides, charts, sheets, text and more. One way to install each.">
 <link rel="stylesheet" href="style.css">
-
 </head>
 <body>
 <header class="site-header">
