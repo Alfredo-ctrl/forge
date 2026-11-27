@@ -1,5 +1,9 @@
 """Regenerate the Forge hub README table and website from apps.json.
 
+The page layout lives in docs/index.template.html and the filter/copy
+script in docs/app.js; this script only fills in the cards and the count.
+
+
 Usage: python3 scripts/build_site.py
 Run it from anywhere; paths resolve from this file's location.
 Output is deterministic: running it twice produces identical files.
@@ -13,6 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APPS_JSON = os.path.join(ROOT, "apps.json")
 README = os.path.join(ROOT, "README.md")
 INDEX = os.path.join(ROOT, "docs", "index.html")
+TEMPLATE = os.path.join(ROOT, "docs", "index.template.html")
 
 TABLE_START = "<!-- APPS:START -->"
 TABLE_END = "<!-- APPS:END -->"
@@ -68,104 +73,6 @@ def card(app):
         app["color"], app["repo"])
 
 
-INDEX_TEMPLATE = """<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Forge — file tools for AI agents</title>
-<meta name="description" content="Forge is a family of file tools for AI agents: image, video, audio, docs, PDF, slides, charts, sheets, text and more. One way to install each.">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="#">Forge</a>
-    <nav>
-      <a href="#tools">Tools</a>
-      <a href="#how">How it works</a>
-      <a href="https://github.com/Alfredo-ctrl/forge">GitHub</a>
-    </nav>
-  </div>
-</header>
-
-<main>
-  <section class="hero">
-    <div class="wrap">
-      <p class="eyebrow">File tools for AI agents</p>
-      <h1>One suite.<br>Every file type.</h1>
-      <p class="lede">Forge is a family of small, sharp tools that let any AI agent work with files: edit an image, cut a video, build a deck, read a spreadsheet. No GUI, no account, no vendor lock-in — a CLI, a Python API and an MCP server in each one.</p>
-      <p class="hero-cta">
-        <a class="btn btn-dark" href="#tools">Browse the <!-- COUNT -->{count}<!-- /COUNT --> tools</a>
-        <a class="btn btn-ghost" href="https://github.com/Alfredo-ctrl/forge">View on GitHub</a>
-      </p>
-      <p class="hero-note">Install any tool with one command: <code>pip install &lt;tool&gt;</code></p>
-    </div>
-  </section>
-
-  <section id="tools" class="tools">
-    <div class="wrap">
-      <div class="tools-head">
-        <h2>The tools</h2>
-        <input id="filter" type="search" placeholder="Filter tools…" aria-label="Filter tools">
-      </div>
-      <div class="grid">
-{cards}
-      </div>
-      <p id="no-results" class="no-results" hidden>No tool matches that filter.</p>
-    </div>
-  </section>
-
-  <section id="how" class="how">
-    <div class="wrap">
-      <h2>How it works</h2>
-      <ol class="steps">
-        <li><strong>Install it.</strong><span><code>pip install &lt;tool&gt;</code> — that is the whole setup. Video and audio tools need ffmpeg installed too.</span></li>
-        <li><strong>Run it.</strong><span>Every tool works from the terminal and prints JSON, so results are easy to parse and chain.</span></li>
-        <li><strong>Drive it from any agent.</strong><span>CLI, Python API or MCP server — any AI agent can drive it, from the cloud or a local model.</span></li>
-      </ol>
-    </div>
-  </section>
-</main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <p><strong>Forge</strong> — file tools for AI agents. Built by Alfredo Ramos.</p>
-    <p><a href="https://github.com/Alfredo-ctrl/forge">github.com/Alfredo-ctrl/forge</a></p>
-  </div>
-</footer>
-
-<script>
-(function () {
-  var filter = document.getElementById("filter");
-  var cards = Array.prototype.slice.call(document.querySelectorAll(".card"));
-  var empty = document.getElementById("no-results");
-  filter.addEventListener("input", function () {
-    var q = filter.value.trim().toLowerCase();
-    var shown = 0;
-    cards.forEach(function (card) {
-      var hit = !q || card.getAttribute("data-search").indexOf(q) !== -1;
-      card.style.display = hit ? "" : "none";
-      if (hit) shown++;
-    });
-    empty.hidden = shown !== 0;
-  });
-  document.querySelectorAll(".copy").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      var text = btn.getAttribute("data-copy");
-      if (navigator.clipboard) {
-        navigator.clipboard.writeText(text).then(function () {
-          btn.textContent = "Copied";
-          setTimeout(function () { btn.textContent = "Copy"; }, 1500);
-        });
-      }
-    });
-  });
-})();
-</script>
-</body>
-</html>
-"""
 
 
 def build_readme(data):
@@ -182,8 +89,10 @@ def build_readme(data):
 
 
 def build_index(data):
+    with open(TEMPLATE, encoding="utf-8") as f:
+        template = f.read()
     cards = "\n".join(card(app) for app in data["apps"])
-    page = INDEX_TEMPLATE.replace("{count}", str(len(data["apps"])))
+    page = template.replace("{count}", str(len(data["apps"])))
     page = page.replace("{cards}", cards)
     os.makedirs(os.path.dirname(INDEX), exist_ok=True)
     with open(INDEX, "w", encoding="utf-8") as f:
