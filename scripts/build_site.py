@@ -51,7 +51,7 @@ def card(app):
     example = html.escape(app["example"])
     return """      <article class="card" data-search="%s %s">
         <div class="card-top">
-          <img class="logo" src="../%s" alt="%s logo" width="64" height="64">
+          <img class="logo" src="%s" alt="%s logo" width="64" height="64">
           <div>
             <h3>%s</h3>
             <p class="tagline">%s</p>
@@ -76,12 +76,12 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
 <title>Forge — file tools for AI agents</title>
 <meta name="description" content="Forge is a family of file tools for AI agents: image, video, audio, docs, PDF, slides, charts, sheets, text and more. One way to install each.">
 <link rel="stylesheet" href="style.css">
-<link rel="icon" href="../assets/logos/forge.svg" type="image/svg+xml">
+<link rel="icon" href="assets/logos/forge.svg" type="image/svg+xml">
 </head>
 <body>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="#"><img src="../assets/logos/forge.svg" alt="Forge logo" width="36" height="36"><span>Forge</span></a>
+    <a class="brand" href="#"><img src="assets/logos/forge.svg" alt="Forge logo" width="36" height="36"><span>Forge</span></a>
     <nav>
       <a href="#tools">Tools</a>
       <a href="#how">How it works</a>
