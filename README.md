@@ -1,6 +1,6 @@
 # Forge
 
-File tools for AI agents. One family, one way to install each: a CLI, a Python API and an MCP server that any agent can drive. No GUI, no account, no vendor lock-in.
+Twelve small tools, one per kind of file. Each installs with pip, runs from the terminal and prints JSON, so scripts and agents can chain them. Pick one below.
 
 **Website:** https://alfredo-ctrl.github.io/forge/
 
@@ -12,18 +12,18 @@ File tools for AI agents. One family, one way to install each: a CLI, a Python A
 
 | | Tool | What it does | Install | Try it |
 | --- | --- | --- | --- | --- |
-| <img src="assets/logos/pixelforge.svg" width="48" alt="pixelforge logo"> | [pixelforge](https://github.com/Alfredo-ctrl/pixelforge) | Edit images from the terminal — filters, color, crops, effects. | `pip install pixelforge` | `pixelforge ops` |
-| <img src="assets/logos/vidforge.svg" width="48" alt="vidforge logo"> | [vidforge](https://github.com/Alfredo-ctrl/vidforge) | Edit video over ffmpeg — trim, scale, filters, speed. | `pip install vidforge` | `vidforge ops` |
-| <img src="assets/logos/audforge.svg" width="48" alt="audforge logo"> | [audforge](https://github.com/Alfredo-ctrl/audforge) | Edit audio over ffmpeg — trim, normalize, fades, filters. | `pip install audforge` | `audforge ops` |
-| <img src="assets/logos/docforge.svg" width="48" alt="docforge logo"> | [docforge](https://github.com/Alfredo-ctrl/docforge) | Edit Word and PDF documents — text, headings, metadata. | `pip install docforge` | `docforge describe -i report.docx` |
-| <img src="assets/logos/pdfforge.svg" width="48" alt="pdfforge logo"> | [pdfforge](https://github.com/Alfredo-ctrl/pdfforge) | Work with PDF files — merge, split, watermark, read. | `pip install pdfforge` | `pdfforge describe -i report.pdf` |
-| <img src="assets/logos/slideforge.svg" width="48" alt="slideforge logo"> | [slideforge](https://github.com/Alfredo-ctrl/slideforge) | Build slide decks from JSON or Markdown. | `pip install slideforge` | `slideforge themes` |
-| <img src="assets/logos/chartforge.svg" width="48" alt="chartforge logo"> | [chartforge](https://github.com/Alfredo-ctrl/chartforge) | Draw charts from JSON or CSV — PNG or SVG. | `pip install chartforge` | `chartforge types` |
-| <img src="assets/logos/sheetforge.svg" width="48" alt="sheetforge logo"> | [sheetforge](https://github.com/Alfredo-ctrl/sheetforge) | Create, read and edit real .xlsx spreadsheets. | `pip install sheetforge` | `sheetforge sheets -i sales.xlsx` |
-| <img src="assets/logos/textforge.svg" width="48" alt="textforge logo"> | [textforge](https://github.com/Alfredo-ctrl/textforge) | Clean, count and summarize text — the prep work before NLP. | `pip install textforge` | `textforge stats --input article.txt` |
-| <img src="assets/logos/exifclean.svg" width="48" alt="exifclean logo"> | [exifclean](https://github.com/Alfredo-ctrl/exifclean) | Strip EXIF and metadata out of images, keep the pixels. | `pip install exifclean` | `exifclean photo.jpg --list` |
-| <img src="assets/logos/csv2json.svg" width="48" alt="csv2json logo"> | [csv2json](https://github.com/Alfredo-ctrl/csv2json) | Convert CSV and JSON tables, both ways. | `pip install csv2json` | `csv2json describe -i sales.csv` |
-| <img src="assets/logos/qrforge.svg" width="48" alt="qrforge logo"> | [qrforge](https://github.com/Alfredo-ctrl/qrforge) | Make QR codes from text, links or Wi-Fi logins. | `pip install qrforge` | `qrforge make "https://example.com" -o link.png` |
+| <img src="assets/logos/pixelforge.svg" width="48" alt="pixelforge logo"> | [pixelforge](https://github.com/Alfredo-ctrl/pixelforge) | Filters, color and crops for images, from the terminal. | `pip install pixelforge` | `pixelforge ops` |
+| <img src="assets/logos/vidforge.svg" width="48" alt="vidforge logo"> | [vidforge](https://github.com/Alfredo-ctrl/vidforge) | Trim, resize and filter video without writing ffmpeg flags. | `pip install vidforge` | `vidforge ops` |
+| <img src="assets/logos/audforge.svg" width="48" alt="audforge logo"> | [audforge](https://github.com/Alfredo-ctrl/audforge) | Trim, normalize and convert audio; transcribes with local Whisper. | `pip install audforge` | `audforge ops` |
+| <img src="assets/logos/docforge.svg" width="48" alt="docforge logo"> | [docforge](https://github.com/Alfredo-ctrl/docforge) | Edit Word documents — text, headings, metadata. Read and convert PDF. | `pip install docforge` | `docforge describe -i report.docx` |
+| <img src="assets/logos/pdfforge.svg" width="48" alt="pdfforge logo"> | [pdfforge](https://github.com/Alfredo-ctrl/pdfforge) | Merge, split, watermark and read PDF files. | `pip install pdfforge` | `pdfforge describe -i report.pdf` |
+| <img src="assets/logos/slideforge.svg" width="48" alt="slideforge logo"> | [slideforge](https://github.com/Alfredo-ctrl/slideforge) | Slide decks from JSON or Markdown, no presentation app needed. | `pip install slideforge` | `slideforge themes` |
+| <img src="assets/logos/chartforge.svg" width="48" alt="chartforge logo"> | [chartforge](https://github.com/Alfredo-ctrl/chartforge) | Charts from JSON or CSV, saved as PNG or SVG. | `pip install chartforge` | `chartforge types` |
+| <img src="assets/logos/sheetforge.svg" width="48" alt="sheetforge logo"> | [sheetforge](https://github.com/Alfredo-ctrl/sheetforge) | Read, edit and build real .xlsx spreadsheets. | `pip install sheetforge` | `sheetforge sheets -i sales.xlsx` |
+| <img src="assets/logos/textforge.svg" width="48" alt="textforge logo"> | [textforge](https://github.com/Alfredo-ctrl/textforge) | Count, clean and cut text down before it goes into a model. | `pip install textforge` | `textforge stats --input article.txt` |
+| <img src="assets/logos/exifclean.svg" width="48" alt="exifclean logo"> | [exifclean](https://github.com/Alfredo-ctrl/exifclean) | Strips location and camera data from photos, pixels untouched. | `pip install exifclean` | `exifclean photo.jpg --list` |
+| <img src="assets/logos/csv2json.svg" width="48" alt="csv2json logo"> | [csv2json](https://github.com/Alfredo-ctrl/csv2json) | CSV to JSON and back, keeping the table shape. | `pip install csv2json` | `csv2json describe -i sales.csv` |
+| <img src="assets/logos/qrforge.svg" width="48" alt="qrforge logo"> | [qrforge](https://github.com/Alfredo-ctrl/qrforge) | QR codes for links, text and Wi-Fi logins. | `pip install qrforge` | `qrforge make "https://example.com" -o link.png` |
 
 audforge and vidforge shell out to ffmpeg — install that first (`apt install ffmpeg` / `brew install ffmpeg`).
 
@@ -46,7 +46,7 @@ Every command prints JSON, so results are easy to parse and chain. Each tool has
 ## Add a tool
 
 1. Add the tool to `apps.json` (name, tagline, repo, install command, example, color, logo, monogram).
-2. Run `python3 scripts/build_site.py` — it regenerates the table above and `docs/index.html` from `apps.json`.
+2. Run `python3 scripts/build_site.py` — it regenerates the table above and `docs/index.html` from `apps.json`. The page layout lives in `docs/index.template.html` and the filter/copy script in `docs/app.js`; the script only fills in the cards and the count.
 3. Commit the updated `README.md` and `docs/index.html`.
 
 To add a logo, run `python3 scripts/make_logos.py` after adding the tool to `apps.json`.
