@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Forge — file tools for AI agents</title>
-<meta name="description" content="Forge is a family of file tools for AI agents: image, video, audio, docs, PDF, slides, charts, sheets, text and more. One way to install each.">
+<title>Forge — edit files from the terminal</title>
+<meta name="description" content="Forge: twelve small tools that edit one kind of file each — image, video, audio, docs, PDF, slides, charts, sheets, text and more — and print JSON.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -22,9 +22,9 @@
 <main>
   <section class="hero">
     <div class="wrap">
-      <p class="eyebrow">File tools for AI agents</p>
-      <h1>One suite.<br>Every file type.</h1>
-      <p class="lede">Forge is a family of small, sharp tools that let any AI agent work with files: edit an image, cut a video, build a deck, read a spreadsheet. No GUI, no account, no vendor lock-in — a CLI, a Python API and an MCP server in each one.</p>
+      <p class="eyebrow">Twelve small CLIs for files</p>
+      <h1>Edit files<br>from the terminal.</h1>
+      <p class="lede">Forge is twelve tools that each edit one kind of file — an image, a video, a voice note, a Word doc, a spreadsheet — and print JSON, so a script or an agent can chain them without opening an app.</p>
       <p class="hero-cta">
         <a class="btn btn-dark" href="#tools">Browse the <!-- COUNT -->12<!-- /COUNT --> tools</a>
         <a class="btn btn-ghost" href="https://github.com/Alfredo-ctrl/forge">View on GitHub</a>
@@ -40,144 +40,144 @@
         <input id="filter" type="search" placeholder="Filter tools…" aria-label="Filter tools">
       </div>
       <div class="grid">
-      <article class="card" data-search="pixelforge edit images from the terminal — filters, color, crops, effects. edit images from the terminal — filters, color, crops, effects.">
+      <article class="card" data-search="pixelforge filters, color and crops for images, from the terminal. filters, color and crops for images, from the terminal.">
         <div class="card-top">
           <img class="logo" src="assets/logos/pixelforge.svg" alt="pixelforge logo" width="64" height="64">
           <div>
             <h3>pixelforge</h3>
-            <p class="tagline">Edit images from the terminal — filters, color, crops, effects.</p>
+            <p class="tagline">Filters, color and crops for images, from the terminal.</p>
           </div>
         </div>
         <div class="cmd"><code>pip install pixelforge</code><button type="button" class="copy" data-copy="pip install pixelforge" aria-label="Copy install command">Copy</button></div>
         <p class="example"><span>Try it:</span> <code>pixelforge ops</code></p>
         <a class="btn" style="--accent: #E8590C" href="https://github.com/Alfredo-ctrl/pixelforge">Get it on GitHub</a>
       </article>
-      <article class="card" data-search="vidforge edit video over ffmpeg — trim, scale, filters, speed. edit video over ffmpeg — trim, scale, filters, speed.">
+      <article class="card" data-search="vidforge trim, resize and filter video without writing ffmpeg flags. trim, resize and filter video without writing ffmpeg flags.">
         <div class="card-top">
           <img class="logo" src="assets/logos/vidforge.svg" alt="vidforge logo" width="64" height="64">
           <div>
             <h3>vidforge</h3>
-            <p class="tagline">Edit video over ffmpeg — trim, scale, filters, speed.</p>
+            <p class="tagline">Trim, resize and filter video without writing ffmpeg flags.</p>
           </div>
         </div>
         <div class="cmd"><code>pip install vidforge</code><button type="button" class="copy" data-copy="pip install vidforge" aria-label="Copy install command">Copy</button></div>
         <p class="example"><span>Try it:</span> <code>vidforge ops</code></p>
         <a class="btn" style="--accent: #7048E8" href="https://github.com/Alfredo-ctrl/vidforge">Get it on GitHub</a>
       </article>
-      <article class="card" data-search="audforge edit audio over ffmpeg — trim, normalize, fades, filters. edit audio over ffmpeg — trim, normalize, fades, filters.">
+      <article class="card" data-search="audforge trim, normalize and convert audio; transcribes with local whisper. trim, normalize and convert audio; transcribes with local whisper.">
         <div class="card-top">
           <img class="logo" src="assets/logos/audforge.svg" alt="audforge logo" width="64" height="64">
           <div>
             <h3>audforge</h3>
-            <p class="tagline">Edit audio over ffmpeg — trim, normalize, fades, filters.</p>
+            <p class="tagline">Trim, normalize and convert audio; transcribes with local Whisper.</p>
           </div>
         </div>
         <div class="cmd"><code>pip install audforge</code><button type="button" class="copy" data-copy="pip install audforge" aria-label="Copy install command">Copy</button></div>
         <p class="example"><span>Try it:</span> <code>audforge ops</code></p>
         <a class="btn" style="--accent: #0CA678" href="https://github.com/Alfredo-ctrl/audforge">Get it on GitHub</a>
       </article>
-      <article class="card" data-search="docforge edit word and pdf documents — text, headings, metadata. edit word and pdf documents — text, headings, metadata.">
+      <article class="card" data-search="docforge edit word documents — text, headings, metadata. read and convert pdf. edit word documents — text, headings, metadata. read and convert pdf.">
         <div class="card-top">
           <img class="logo" src="assets/logos/docforge.svg" alt="docforge logo" width="64" height="64">
           <div>
             <h3>docforge</h3>
-            <p class="tagline">Edit Word and PDF documents — text, headings, metadata.</p>
+            <p class="tagline">Edit Word documents — text, headings, metadata. Read and convert PDF.</p>
           </div>
         </div>
         <div class="cmd"><code>pip install docforge</code><button type="button" class="copy" data-copy="pip install docforge" aria-label="Copy install command">Copy</button></div>
         <p class="example"><span>Try it:</span> <code>docforge describe -i report.docx</code></p>
         <a class="btn" style="--accent: #1971C2" href="https://github.com/Alfredo-ctrl/docforge">Get it on GitHub</a>
       </article>
-      <article class="card" data-search="pdfforge work with pdf files — merge, split, watermark, read. work with pdf files — merge, split, watermark, read.">
+      <article class="card" data-search="pdfforge merge, split, watermark and read pdf files. merge, split, watermark and read pdf files.">
         <div class="card-top">
           <img class="logo" src="assets/logos/pdfforge.svg" alt="pdfforge logo" width="64" height="64">
           <div>
             <h3>pdfforge</h3>
-            <p class="tagline">Work with PDF files — merge, split, watermark, read.</p>
+            <p class="tagline">Merge, split, watermark and read PDF files.</p>
           </div>
         </div>
         <div class="cmd"><code>pip install pdfforge</code><button type="button" class="copy" data-copy="pip install pdfforge" aria-label="Copy install command">Copy</button></div>
         <p class="example"><span>Try it:</span> <code>pdfforge describe -i report.pdf</code></p>
         <a class="btn" style="--accent: #E03131" href="https://github.com/Alfredo-ctrl/pdfforge">Get it on GitHub</a>
       </article>
-      <article class="card" data-search="slideforge build slide decks from json or markdown. build slide decks from json or markdown.">
+      <article class="card" data-search="slideforge slide decks from json or markdown, no presentation app needed. slide decks from json or markdown, no presentation app needed.">
         <div class="card-top">
           <img class="logo" src="assets/logos/slideforge.svg" alt="slideforge logo" width="64" height="64">
           <div>
             <h3>slideforge</h3>
-            <p class="tagline">Build slide decks from JSON or Markdown.</p>
+            <p class="tagline">Slide decks from JSON or Markdown, no presentation app needed.</p>
           </div>
         </div>
         <div class="cmd"><code>pip install slideforge</code><button type="button" class="copy" data-copy="pip install slideforge" aria-label="Copy install command">Copy</button></div>
         <p class="example"><span>Try it:</span> <code>slideforge themes</code></p>
         <a class="btn" style="--accent: #F08C00" href="https://github.com/Alfredo-ctrl/slideforge">Get it on GitHub</a>
       </article>
-      <article class="card" data-search="chartforge draw charts from json or csv — png or svg. draw charts from json or csv — png or svg.">
+      <article class="card" data-search="chartforge charts from json or csv, saved as png or svg. charts from json or csv, saved as png or svg.">
         <div class="card-top">
           <img class="logo" src="assets/logos/chartforge.svg" alt="chartforge logo" width="64" height="64">
           <div>
             <h3>chartforge</h3>
-            <p class="tagline">Draw charts from JSON or CSV — PNG or SVG.</p>
+            <p class="tagline">Charts from JSON or CSV, saved as PNG or SVG.</p>
           </div>
         </div>
         <div class="cmd"><code>pip install chartforge</code><button type="button" class="copy" data-copy="pip install chartforge" aria-label="Copy install command">Copy</button></div>
         <p class="example"><span>Try it:</span> <code>chartforge types</code></p>
         <a class="btn" style="--accent: #1098AD" href="https://github.com/Alfredo-ctrl/chartforge">Get it on GitHub</a>
       </article>
-      <article class="card" data-search="sheetforge create, read and edit real .xlsx spreadsheets. create, read and edit real .xlsx spreadsheets.">
+      <article class="card" data-search="sheetforge read, edit and build real .xlsx spreadsheets. read, edit and build real .xlsx spreadsheets.">
         <div class="card-top">
           <img class="logo" src="assets/logos/sheetforge.svg" alt="sheetforge logo" width="64" height="64">
           <div>
             <h3>sheetforge</h3>
-            <p class="tagline">Create, read and edit real .xlsx spreadsheets.</p>
+            <p class="tagline">Read, edit and build real .xlsx spreadsheets.</p>
           </div>
         </div>
         <div class="cmd"><code>pip install sheetforge</code><button type="button" class="copy" data-copy="pip install sheetforge" aria-label="Copy install command">Copy</button></div>
         <p class="example"><span>Try it:</span> <code>sheetforge sheets -i sales.xlsx</code></p>
         <a class="btn" style="--accent: #2F9E44" href="https://github.com/Alfredo-ctrl/sheetforge">Get it on GitHub</a>
       </article>
-      <article class="card" data-search="textforge clean, count and summarize text — the prep work before nlp. clean, count and summarize text — the prep work before nlp.">
+      <article class="card" data-search="textforge count, clean and cut text down before it goes into a model. count, clean and cut text down before it goes into a model.">
         <div class="card-top">
           <img class="logo" src="assets/logos/textforge.svg" alt="textforge logo" width="64" height="64">
           <div>
             <h3>textforge</h3>
-            <p class="tagline">Clean, count and summarize text — the prep work before NLP.</p>
+            <p class="tagline">Count, clean and cut text down before it goes into a model.</p>
           </div>
         </div>
         <div class="cmd"><code>pip install textforge</code><button type="button" class="copy" data-copy="pip install textforge" aria-label="Copy install command">Copy</button></div>
         <p class="example"><span>Try it:</span> <code>textforge stats --input article.txt</code></p>
         <a class="btn" style="--accent: #6741D9" href="https://github.com/Alfredo-ctrl/textforge">Get it on GitHub</a>
       </article>
-      <article class="card" data-search="exifclean strip exif and metadata out of images, keep the pixels. strip exif and metadata out of images, keep the pixels.">
+      <article class="card" data-search="exifclean strips location and camera data from photos, pixels untouched. strips location and camera data from photos, pixels untouched.">
         <div class="card-top">
           <img class="logo" src="assets/logos/exifclean.svg" alt="exifclean logo" width="64" height="64">
           <div>
             <h3>exifclean</h3>
-            <p class="tagline">Strip EXIF and metadata out of images, keep the pixels.</p>
+            <p class="tagline">Strips location and camera data from photos, pixels untouched.</p>
           </div>
         </div>
         <div class="cmd"><code>pip install exifclean</code><button type="button" class="copy" data-copy="pip install exifclean" aria-label="Copy install command">Copy</button></div>
         <p class="example"><span>Try it:</span> <code>exifclean photo.jpg --list</code></p>
         <a class="btn" style="--accent: #495057" href="https://github.com/Alfredo-ctrl/exifclean">Get it on GitHub</a>
       </article>
-      <article class="card" data-search="csv2json convert csv and json tables, both ways. convert csv and json tables, both ways.">
+      <article class="card" data-search="csv2json csv to json and back, keeping the table shape. csv to json and back, keeping the table shape.">
         <div class="card-top">
           <img class="logo" src="assets/logos/csv2json.svg" alt="csv2json logo" width="64" height="64">
           <div>
             <h3>csv2json</h3>
-            <p class="tagline">Convert CSV and JSON tables, both ways.</p>
+            <p class="tagline">CSV to JSON and back, keeping the table shape.</p>
           </div>
         </div>
         <div class="cmd"><code>pip install csv2json</code><button type="button" class="copy" data-copy="pip install csv2json" aria-label="Copy install command">Copy</button></div>
         <p class="example"><span>Try it:</span> <code>csv2json describe -i sales.csv</code></p>
         <a class="btn" style="--accent: #C2255C" href="https://github.com/Alfredo-ctrl/csv2json">Get it on GitHub</a>
       </article>
-      <article class="card" data-search="qrforge make qr codes from text, links or wi-fi logins. make qr codes from text, links or wi-fi logins.">
+      <article class="card" data-search="qrforge qr codes for links, text and wi-fi logins. qr codes for links, text and wi-fi logins.">
         <div class="card-top">
           <img class="logo" src="assets/logos/qrforge.svg" alt="qrforge logo" width="64" height="64">
           <div>
             <h3>qrforge</h3>
-            <p class="tagline">Make QR codes from text, links or Wi-Fi logins.</p>
+            <p class="tagline">QR codes for links, text and Wi-Fi logins.</p>
           </div>
         </div>
         <div class="cmd"><code>pip install qrforge</code><button type="button" class="copy" data-copy="pip install qrforge" aria-label="Copy install command">Copy</button></div>
@@ -208,33 +208,6 @@
   </div>
 </footer>
 
-<script>
-(function () {
-  var filter = document.getElementById("filter");
-  var cards = Array.prototype.slice.call(document.querySelectorAll(".card"));
-  var empty = document.getElementById("no-results");
-  filter.addEventListener("input", function () {
-    var q = filter.value.trim().toLowerCase();
-    var shown = 0;
-    cards.forEach(function (card) {
-      var hit = !q || card.getAttribute("data-search").indexOf(q) !== -1;
-      card.style.display = hit ? "" : "none";
-      if (hit) shown++;
-    });
-    empty.hidden = shown !== 0;
-  });
-  document.querySelectorAll(".copy").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      var text = btn.getAttribute("data-copy");
-      if (navigator.clipboard) {
-        navigator.clipboard.writeText(text).then(function () {
-          btn.textContent = "Copied";
-          setTimeout(function () { btn.textContent = "Copy"; }, 1500);
-        });
-      }
-    });
-  });
-})();
-</script>
+<script src="app.js"></script>
 </body>
 </html>
